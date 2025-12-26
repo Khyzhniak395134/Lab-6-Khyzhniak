@@ -1,10 +1,12 @@
+# Хижняк Тарас Володимирович, Курс-3
+
 import tkinter as tk
 from tkinter import ttk
 import matplotlib.pyplot as plt
 import numpy as np
 
 
-# --- ОДЕ: варіант 17 ---
+# --- варіант 17 ---
 def f(x, y):
     return 1 / (2*x - y)
 
